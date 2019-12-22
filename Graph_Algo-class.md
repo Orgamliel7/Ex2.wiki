@@ -35,7 +35,6 @@ For more information about our data stracture, you can click the links below:
 
 3) **init(String file_name)** - The method saves the graph to a file.
 
-
 4) **save(String file_name)** - he method saves the graph to a file.
 
 5) **isConnected()** - Returns true if and only if there is a valid path from EVREY node to each other node.  
