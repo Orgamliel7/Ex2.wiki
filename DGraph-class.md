@@ -6,8 +6,11 @@ A Graph is called weighted graph when it has weighted edges which means there ar
 
 2. What is directed Graph?
 A graph that is made up of a set of vertices connected by edges, where the edges have a direction associated with them.
-for more information about our data stracture, you can click here 
+
+For more information about our data stracture, you can click the links below:
+ 
 [Directed graph](https://en.wikipedia.org/wiki/Directed_graph)
+
 [Weighted  graph](http://www.mathcs.emory.edu/~cheung/Courses/171/Syllabus/11-Graph/weighted.html)
 
 
