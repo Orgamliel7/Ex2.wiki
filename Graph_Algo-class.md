@@ -3,18 +3,30 @@
 
 
 ### The class is dealing with complicated algorithms like: TSP, shortest path, is connected. 
-1. What is TSP?
-A Graph is called weighted graph when it has weighted edges which means there are some cost associated with each edge in graph.
+1. **What is TSP?**
 
-2. What is directed Graph?
-A graph that is made up of a set of vertices connected by edges, where the edges have a direction associated with them.
+The travelling salesman problem asks the following question:
+ "Given a list of cities and the distances between each pair of cities, what is the shortest possible route that visits 
+  each city and returns to the origin city?"
+
+2. **What is shortest path problem?**
+
+The problem of finding a path between two vertices (or nodes) in a graph such that the sum of the weights of its constituent edges is minimized.
+We've decided to use Dijkstra's algorithm to solve it.
+
+3. **What is strongly connected problem?**
+
+A graph is said to be strongly connected or diconnected if every vertex is reachable from every other vertex.
 
 
 For more information about our data stracture, you can click the links below:
  
-[Directed graph](https://en.wikipedia.org/wiki/Directed_graph)
+[Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
 
-[Weighted  graph](http://www.mathcs.emory.edu/~cheung/Courses/171/Syllabus/11-Graph/weighted.html)
+[Travelling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
+
+[strongly connected graph](https://en.wikipedia.org/wiki/Strongly_connected_component)
+
 
 ## Graph_Algo functions
 1) **init(graph g)** - Init this set of algorithms on the parameter - graph.
