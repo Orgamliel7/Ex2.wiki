@@ -2,12 +2,13 @@
 
 
 
-### The class is dealing with complicated algorithms like: TSP, shortest path, 
-1. What is Weighted Graph?
+### The class is dealing with complicated algorithms like: TSP, shortest path, is connected. 
+1. What is TSP?
 A Graph is called weighted graph when it has weighted edges which means there are some cost associated with each edge in graph.
 
 2. What is directed Graph?
 A graph that is made up of a set of vertices connected by edges, where the edges have a direction associated with them.
+
 
 For more information about our data stracture, you can click the links below:
  
