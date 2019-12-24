@@ -8,5 +8,6 @@ shortest path, **t**ravelling **s**alesperson **p**roblem and more..
 
 
 We hope you'll find it atractive and helpful!
+
 ![The Maze of Waze 
 ](https://p7.hiclipart.com/preview/442/218/476/5bbf557ba85a6-thumbnail.jpg)
