@@ -32,3 +32,4 @@ int _tag - for algorithms implementation
 * setInfo(String s) - sets the input info.
 * getTag() - returns the tag of the vertex.
 * setTag(int t) - sets the input tag.
+![vertex](https://qph.fs.quoracdn.net/main-qimg-9ae58d4889caaeb809f2bfbf812b624a.webp)
