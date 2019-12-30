@@ -23,12 +23,12 @@ int _tag - for algorithms implementation
  
 ### Vertex class methods:
 
-getKey() - returns the key of the vertex.
-getLocation() - return the location as Point3D.
-setLocation(Point3D p) - sets the given location.
-getWeight() - returns the weight.
-setWeight(double w) - sets the given weight.
-getInfo() - returns the info.
-setInfo(String s) - sets the given info.
-getTag() - returns the tag.
-setTag(int t) - sets the given tag.
+* getKey() - returns key of the vertex.
+* getLocation() - return location as Point3D object.
+* setLocation(Point3D p) - sets the input location.
+* getWeight() - returns the weight of the vertex.
+* setWeight(double w) - sets the input weight.
+* getInfo() - returns the info of the vertex.
+* setInfo(String s) - sets the input info.
+* getTag() - returns the tag of the vertex.
+* setTag(int t) - sets the input tag.
