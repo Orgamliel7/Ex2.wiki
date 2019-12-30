@@ -1,6 +1,7 @@
-This class will hold a vertex which is a node in the graph, implements node_data.
+Vertex class represents a node in our weighted directed graph,
+The class implements the interface node_data.
 
-Each vertex has those set of parameters:
+Vertex class field:
 
 key- the ID of the vertex.
 location- the Location of the vertex, implemented with Point3D from class.
