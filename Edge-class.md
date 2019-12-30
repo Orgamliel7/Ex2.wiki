@@ -1,6 +1,8 @@
-The class hold a edge from Source node to edge node.
+Edge class represents an edge from one vertex to another.
+The class implements the interface edge_data.
 
-Each edge has those set of parameters:
+Edge class field:
+
 
 srcVertex - Integer value that holds the key of the source vertex.
 destVertx - Integer value that holds the key of the destination vertex.
