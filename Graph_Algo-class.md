@@ -45,3 +45,4 @@ For more information about our data stracture, you can click the links below:
 
 8) **List<node_data> TSP(List<Integer> targets)** - computes a relatively short path which visit each node in the targets List.
 
+![dijkstra algorithm](https://i.ytimg.com/vi/Lfb8qkXzHY0/maxresdefault.jpg)
