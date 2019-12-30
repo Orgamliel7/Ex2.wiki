@@ -40,3 +40,6 @@ For more information about our data stracture, you can click the links below:
 
 
  Our data stracture for the graph is
+
+
+![graph](https://upload.wikimedia.org/wikipedia/commons/b/bc/CPT-Graphs-directed-weighted-ex1.svg)
