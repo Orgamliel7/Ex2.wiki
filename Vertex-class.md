@@ -1,24 +1,27 @@
-Vertex class represents a node in our weighted directed graph,
+# Vertex class represents a node in our weighted directed graph,
 The class implements the interface node_data.
 
-Vertex class field:
+## Vertex class field:
 
-key- the ID of the vertex.
-location- the Location of the vertex, implemented with Point3D from class.
-weight- holds a double which represent the weight of the vertex, useful in some algorithms.
-metadata- hold a string value, useful for some algorithms.
-tag- hold a integer value, useful for algorithms.
-Vertex supports those constructors :
+int _key - the identifier of each node.
+Point3D _location - using Point3D object to represent the location of the node.
+double _weight - the weight of the node.
+String _info - for algorithms implementation.
+int _tag - for algorithms implementation
 
-vertex() - creates empty vertex without any parameters and every parameter is set to 0.
-vertex(int key) - creates a vertex with the specified key, rest of the parameters are empty.
-vertex(int key,int x,int y) - creates a vertex with the specified key and sets the location to the point x and y.
-vertex(int key,Point3D location) - creates a vertex with the specified key, and sets the given location.
-vertex(int key,Point3D location,double weight) - creates a vertex with the specified key, sets the location and given weight.
-vertex(int key,Point3D location,double weight,int tag) - creates a vertex with the specified key,sets the location,weight and tag.
-vertex(vertex other)- copy constructor for vertex.
-vertex(node_data other) - copy constructor for node_data.
-The methods can be used on the vertex object :
+
+ ### constructors of Vertex class:
+
+1)  vertex(int key) - builds a vertex with the key, rest of the parameters are empty.
+2)  vertex(int key,Point3D location) - builds a vertex with the unique int key and fixed the input Point3D location.
+3)  vertex(int key,Point3D location,double weight) - builds a vertex with the unique int key, fixed the input Point3D location and the weight (double type).
+4)  vertex(int key,Point3D location,double weight,int tag) - builds a vertex with the unique int key, fixed the input Point3D location and the weight and tag.
+
+5) vertex(vertex other)- it's a copy constructor for vertex.
+
+6) vertex(node_data other) - it's a copy constructor for node_data.
+ 
+### Vertex class methods:
 
 getKey() - returns the key of the vertex.
 getLocation() - return the location as Point3D.
