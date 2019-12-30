@@ -28,3 +28,5 @@ int _tag - keeps an int for algorithms implementation.
 * setInfo(String s) - sets the input string in the info.
 * getTag() - returns the tag of the edge.
 * setTag(int t) - sets the input tag.
+
+![edge](https://media.geeksforgeeks.org/wp-content/uploads/kargest-subset-of-graph-vertices-with-edges-of-2-or-more-colors-2.png)
