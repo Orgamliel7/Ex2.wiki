@@ -16,7 +16,7 @@ int _tag - keeps an int for algorithms implementation.
 1) edges(int srcVertex,int destVerex,double weight) - creates edge from int Source to int destination and input weight.
 2) edges(int srcVertex,int destVerex,double weight,int tag) - creates edge from int source to int destination and input weight and tag.
 3) edges(edges other) - it's a copy constructor for other edges.
-
+4) edges() - creates empty edge, default constructor.
 
 	
 ### Edge class methods :
