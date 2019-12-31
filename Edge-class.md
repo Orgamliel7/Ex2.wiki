@@ -13,10 +13,10 @@ int _tag - keeps an int for algorithms implementation.
 ### constructors of Edge class:
 
 
-1) edges(int srcVertex,int destVerex,double weight) - creates edge from int Source to int destination and input weight.
-2) edges(int srcVertex,int destVerex,double weight,int tag) - creates edge from int source to int destination and input weight and tag.
-3) edges(edges other) - it's a copy constructor for other edges.
-4) edges() - creates empty edge, default constructor.
+1) Edges(int srcVertex,int destVerex,double weight) - creates edge from int Source to int destination and input weight.
+2) Edges(int srcVertex,int destVerex,double weight,int tag) - creates edge from int source to int destination and input weight and tag.
+3) Edges(edges other) - it's a copy constructor for other edges.
+4) Edges() - creates empty edge, default constructor.
 
 	
 ### Edge class methods :
