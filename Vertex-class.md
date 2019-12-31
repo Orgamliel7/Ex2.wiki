@@ -12,14 +12,15 @@ int _tag - for algorithms implementation
 
  ### constructors of Vertex class:
 
-1)  vertex(int key) - builds a vertex with the key, rest of the parameters are empty.
-2)  vertex(int key,Point3D location) - builds a vertex with the unique int key and fixed the input Point3D location.
-3)  vertex(int key,Point3D location,double weight) - builds a vertex with the unique int key, fixed the input Point3D location and the weight (double type).
-4)  vertex(int key,Point3D location,double weight,int tag) - builds a vertex with the unique int key, fixed the input Point3D location and the weight and tag.
+1)  Vertex (int key) - builds a vertex with the key, rest of the parameters are empty.
+2)  Vertex (int key,Point3D location) - builds a vertex with the unique int key and fixed the input Point3D location.
+3)  Vertex (int key,Point3D location,double weight) - builds a vertex with the unique int key, fixed the input Point3D location and the weight (double type).
+4)  Vertex (int key,Point3D location,double weight,int tag) - builds a vertex with the unique int key, fixed the input Point3D location and the weight and tag.
 
-5) vertex(vertex other)- it's a copy constructor for vertex.
+5) Vertex (vertex other)- it's a copy constructor for vertex.
 
-6) vertex(node_data other) - it's a copy constructor for node_data.
+6) Vertex (node_data other) - it's a copy constructor for node_data.
+7) Vertex () - creates empty edge, default constructor.
  
 ### Vertex class methods:
 
