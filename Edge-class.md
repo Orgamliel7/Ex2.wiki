@@ -1,6 +1,7 @@
 # Edge class represents an edge from one vertex to another.
 The class implements the interface edge_data.
 
+* notice: Edges are automatically created while given two vertices
 ## Edge class field:
 
 int _src - keeps the key of the source vertex.
